@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleDesk (B2B Studio) &bull; Wholesale Apparel Pipeline & Drop Tracking Platform</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- StyleDesk Landing Page Styles -->
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+  <!-- ======================================================================= -->
+  <!-- 1. NAVIGATION BAR                                                       -->
+  <!-- ======================================================================= -->
+  <header>
+    <nav class="navbar navbar-expand-lg landing-nav" aria-label="Landing Page Navigation">
+      <div class="container px-3 px-lg-4">
+        <!-- Brand Monogram & Title -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <span class="landing-logo-mark">SD</span>
+          <span class="landing-logo-title">StyleDesk</span>
+          <span class="landing-logo-pill">B2B Studio</span>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#landingNavCollapse"
+          aria-controls="landingNavCollapse"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav Links & CTAs -->
+        <div class="collapse navbar-collapse" id="landingNavCollapse">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 py-2 py-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#features">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pipeline">Drop Visibility</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#metrics">Wholesale Metrics</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#testimonials">Brands</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="tests.html" target="_blank">
+                <i class="bi bi-shield-check me-1 text-primary"></i> Unit Tests
+              </a>
+            </li>
+          </ul>
+
+          <div class="d-flex align-items-center gap-2 pt-2 pt-lg-0">
+            <a href="app.html#pipeline" class="btn btn-white-outline">
+              <i class="bi bi-kanban"></i> Pipeline View
+            </a>
+            <a href="app.html#dashboard" class="btn btn-electric" id="navPrimaryCta">
+              Launch Studio <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======================================================================= -->
+    <!-- 2. HERO SECTION WITH DROP VISIBILITY SHOWCASE                           -->
+    <!-- ======================================================================= -->
+    <section class="hero-section text-center">
+      <div class="container px-3 px-lg-4">
+        <!-- Floating Pill Badge -->
+        <div>
+          <span class="hero-pill-badge">
+            <span class="hero-pill-pulse"></span>
+            Fast-Fashion B2B & Seasonal Production OS
+          </span>
+        </div>
+
+        <!-- Hero Headline -->
+        <h1 class="hero-heading">
+          The Revenue Engine for <br>
+          <span class="hero-gradient-text">Wholesale Apparel & Drop Pipelines</span>
+        </h1>
+
+        <!-- Subheading -->
+        <p class="hero-subheading">
+          Manage B2B wholesale orders, college fest merch, influencer capsule collabs, and bulk production drops. Built for modern apparel labels demanding real-time order visibility, stage velocity, and zero sample friction.
+        </p>
+
+        <!-- CTA Action Group -->
+        <div class="d-flex align-items-center justify-content-center flex-wrap gap-3 mb-5">
+          <a href="app.html#dashboard" class="btn btn-electric btn-electric-lg shadow-sm" id="heroPrimaryCta">
+            Launch StyleDesk Studio <i class="bi bi-arrow-up-right-square ms-1"></i>
+          </a>
+          <a href="app.html#pipeline" class="btn btn-white-outline btn-white-outline-lg">
+            <i class="bi bi-kanban me-1 text-primary"></i> Explore Live Pipeline
+          </a>
+        </div>
+
+        <!-- Hero Window Showcase Mockup (Wholesale Order Drop Visibility) -->
+        <div class="hero-mockup-wrapper text-start">
+          <!-- Window Chrome Header -->
+          <div class="hero-mockup-header">
+            <div class="mockup-dots">
+              <span class="mockup-dot mockup-dot-red"></span>
+              <span class="mockup-dot mockup-dot-yellow"></span>
+              <span class="mockup-dot mockup-dot-green"></span>
+            </div>
+            <div class="mockup-search-bar d-none d-sm-block">
+              <i class="bi bi-lock-fill me-1 text-secondary"></i> styledesk.local/studio/pipeline-drops
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <span class="badge bg-success-subtle text-success border border-success px-2 py-1 small">
+                <i class="bi bi-circle-fill me-1" style="font-size: 6px;"></i> Active Session
+              </span>
+            </div>
+          </div>
+
+          <!-- Mockup Content: Live Wholesale Drop & Pipeline Snapshot -->
+          <div class="p-3 p-md-4 bg-white">
+            <!-- Top Metric Snapshot Strip -->
+            <div class="row g-2 mb-3">
+              <div class="col-md-3 col-6">
+                <div class="p-2 border rounded-3 bg-light-subtle">
+                  <div class="text-secondary small fw-semibold text-uppercase" style="font-size: 0.68rem; letter-spacing: 0.05em;">Open Pipeline</div>
+                  <div class="h5 fw-bold text-primary mb-0 tabular-nums">₹48,50,000</div>
+                  <div class="text-secondary micro-text" style="font-size: 0.72rem;">5 active drops</div>
+                </div>
+              </div>
+              <div class="col-md-3 col-6">
+                <div class="p-2 border rounded-3 bg-light-subtle">
+                  <div class="text-secondary small fw-semibold text-uppercase" style="font-size: 0.68rem; letter-spacing: 0.05em;">Won This Month</div>
+                  <div class="h5 fw-bold text-success mb-0 tabular-nums">₹14,90,000</div>
+                  <div class="text-secondary micro-text" style="font-size: 0.72rem;">2 booked drops</div>
+                </div>
+              </div>
+              <div class="col-md-3 col-6">
+                <div class="p-2 border rounded-3 bg-light-subtle">
+                  <div class="text-secondary small fw-semibold text-uppercase" style="font-size: 0.68rem; letter-spacing: 0.05em;">Production Volume</div>
+                  <div class="h5 fw-bold text-dark mb-0 tabular-nums">3,700 pcs</div>
+                  <div class="text-secondary micro-text" style="font-size: 0.72rem;">Fleece, Tees, Denim</div>
+                </div>
+              </div>
+              <div class="col-md-3 col-6">
+                <div class="p-2 border rounded-3 bg-light-subtle">
+                  <div class="text-secondary small fw-semibold text-uppercase" style="font-size: 0.68rem; letter-spacing: 0.05em;">Win Velocity</div>
+                  <div class="h5 fw-bold text-dark mb-0 tabular-nums">67% Ratio</div>
+                  <div class="text-secondary micro-text" style="font-size: 0.72rem;">Avg 14d close</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mini Kanban Lane Drop Visibility Simulation -->
+            <div class="row g-2">
+              <!-- Lane 1: Proposal -->
+              <div class="col-md-4 col-12">
+                <div class="p-2 bg-light rounded-3 border h-100">
+                  <div class="d-flex justify-content-between align-items-center mb-2 px-1">
+                    <span class="small fw-bold text-uppercase" style="font-size: 0.75rem; letter-spacing: 0.05em;">
+                      <span class="drop-status-dot status-blue"></span> Proposal Stage
+                    </span>
+                    <span class="badge bg-white text-secondary border rounded-pill">2 Drops</span>
+                  </div>
+                  <!-- Deal Card -->
+                  <div class="order-drop-card mb-2 bg-white shadow-xs">
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+                      <div class="fw-bold small text-dark">Blitz Youth Fest 2026</div>
+                      <span class="badge bg-danger-subtle text-danger border border-danger small" style="font-size: 0.65rem;">High Priority</span>
+                    </div>
+                    <div class="text-secondary small mb-2" style="font-size: 0.78rem;">
+                      <i class="bi bi-tag me-1"></i> Oversized Drop &bull; 1,200 pcs
+                    </div>
+                    <div class="d-flex justify-content-between align-items-baseline pt-2 border-top">
+                      <span class="fw-bold text-dark tabular-nums">₹7,20,000</span>
+                      <span class="badge bg-light text-secondary border small" style="font-size: 0.7rem;">Target: 15d</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Lane 2: Negotiation -->
+              <div class="col-md-4 col-12">
+                <div class="p-2 bg-light rounded-3 border h-100">
+                  <div class="d-flex justify-content-between align-items-center mb-2 px-1">
+                    <span class="small fw-bold text-uppercase" style="font-size: 0.75rem; letter-spacing: 0.05em;">
+                      <span class="drop-status-dot status-amber"></span> In Negotiation
+                    </span>
+                    <span class="badge bg-white text-secondary border rounded-pill">1 Drop</span>
+                  </div>
+                  <!-- Deal Card -->
+                  <div class="order-drop-card mb-2 bg-white shadow-xs">
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+                      <div class="fw-bold small text-dark">500 Fleece Hoodies Drop</div>
+                      <span class="badge bg-warning-subtle text-warning border border-warning small" style="font-size: 0.65rem;">Medium</span>
+                    </div>
+                    <div class="text-secondary small mb-2" style="font-size: 0.78rem;">
+                      <i class="bi bi-buildings me-1"></i> NexTech Systems &bull; Winter 26
+                    </div>
+                    <div class="d-flex justify-content-between align-items-baseline pt-2 border-top">
+                      <span class="fw-bold text-dark tabular-nums">₹6,50,000</span>
+                      <span class="badge bg-light text-secondary border small" style="font-size: 0.7rem;">Sample Dispatched</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Lane 3: Won (Booked Production) -->
+              <div class="col-md-4 col-12">
+                <div class="p-2 bg-light rounded-3 border h-100">
+                  <div class="d-flex justify-content-between align-items-center mb-2 px-1">
+                    <span class="small fw-bold text-uppercase" style="font-size: 0.75rem; letter-spacing: 0.05em;">
+                      <span class="drop-status-dot status-emerald"></span> Production Won
+                    </span>
+                    <span class="badge bg-white text-secondary border rounded-pill">2 Won</span>
+                  </div>
+                  <!-- Deal Card -->
+                  <div class="order-drop-card mb-2 bg-white shadow-xs" style="border-left: 3px solid var(--sd-emerald);">
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+                      <div class="fw-bold small text-dark">Anime Capsule Drop</div>
+                      <span class="badge bg-success-subtle text-success border border-success small" style="font-size: 0.65rem;">Won & Booked</span>
+                    </div>
+                    <div class="text-secondary small mb-2" style="font-size: 0.78rem;">
+                      <i class="bi bi-stars me-1"></i> Otaku Merch &bull; 1,000 pcs
+                    </div>
+                    <div class="d-flex justify-content-between align-items-baseline pt-2 border-top">
+                      <span class="fw-bold text-success tabular-nums">₹8,40,000</span>
+                      <span class="badge bg-light text-secondary border small" style="font-size: 0.7rem;">Closed Today</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer banner inside preview -->
+            <div class="mt-3 p-2 bg-light-subtle border rounded-3 d-flex justify-content-between align-items-center flex-wrap gap-2">
+              <div class="small text-secondary">
+                <i class="bi bi-info-circle me-1 text-primary"></i> Live data preview from simulated store &bull; 4 sales reps &bull; Client-side security matrix
+              </div>
+              <a href="app.html#pipeline" class="btn btn-sm btn-subtle-success text-decoration-none">
+                Open Full Board &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 3. SOCIAL PROOF & METRICS STRIP                                         -->
+    <!-- ======================================================================= -->
+    <section class="social-strip" id="metrics">
+      <div class="container px-3 px-lg-4">
+        <!-- Top Metrics Row -->
+        <div class="row g-4 justify-content-center align-items-center mb-4">
+          <div class="col-lg-3 col-6">
+            <div class="stat-metric-card">
+              <div class="stat-number stat-number-blue tabular-nums">₹2.4 Cr+</div>
+              <div class="stat-label">Wholesale Pipeline</div>
+              <div class="stat-subtext">Active orders tracked</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6">
+            <div class="stat-metric-card">
+              <div class="stat-number stat-number-emerald tabular-nums">98.4%</div>
+              <div class="stat-label">Drop Delivery Rate</div>
+              <div class="stat-subtext">On-schedule production</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6">
+            <div class="stat-metric-card">
+              <div class="stat-number tabular-nums">6 Categories</div>
+              <div class="stat-label">Fast-Fashion Segments</div>
+              <div class="stat-subtext">Hoodies to accessories</div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-6">
+            <div class="stat-metric-card">
+              <div class="stat-number stat-number-blue tabular-nums">4.2x</div>
+              <div class="stat-label">Collab Conversion</div>
+              <div class="stat-subtext">From lead to booked drop</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trusted Segments Strip -->
+        <div class="text-center pt-3 border-top">
+          <div class="small text-secondary text-uppercase fw-semibold mb-3" style="letter-spacing: 0.08em; font-size: 0.72rem;">
+            Engineered For Modern D2C Fashion & B2B Merchandising Models
+          </div>
+          <div class="d-flex justify-content-center align-items-center flex-wrap gap-2">
+            <span class="client-brand-chip">
+              <i class="bi bi-check2-circle text-success"></i> Streetwear D2C Brands
+            </span>
+            <span class="client-brand-chip">
+              <i class="bi bi-check2-circle text-success"></i> College Fest Merch Networks
+            </span>
+            <span class="client-brand-chip">
+              <i class="bi bi-check2-circle text-success"></i> Creator & Influencer Capsule Collabs
+            </span>
+            <span class="client-brand-chip">
+              <i class="bi bi-check2-circle text-success"></i> Pop-Culture Licensing Partners
+            </span>
+            <span class="client-brand-chip">
+              <i class="bi bi-check2-circle text-success"></i> Regional Wholesale Distributors
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 4. KEY FEATURE CARDS                                                    -->
+    <!-- ======================================================================= -->
+    <section class="section-padding bg-canvas" id="features">
+      <div class="container px-3 px-lg-4">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <span class="section-tag">High-Street B2B Capabilities</span>
+          <h2 class="section-title">Built Exclusively for Fast-Fashion Sales Velocity</h2>
+          <p class="section-desc mx-auto">
+            Traditional CRMs fail apparel brands because they lack drop seasonality, swatch dispatch tracking, and category margin intelligence. StyleDesk fixes that.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Feature 1: Pipeline Stages -->
+          <div class="col-lg-6 col-12">
+            <div class="feature-card">
+              <div class="feature-icon-box icon-box-blue">
+                <i class="bi bi-kanban"></i>
+              </div>
+              <h3 class="feature-card-title">5-Stage Wholesale Drop Pipeline</h3>
+              <p class="feature-card-desc">
+                Track corporate orders and capsule collabs across <strong>Prospecting, Proposal, Negotiation, Won, and Lost</strong>. Drag-and-drop cards with built-in keyboards fallbacks, strict Won date timestamping, and mandatory 3+ character explanations when moving to Lost.
+              </p>
+              <div class="feature-card-badge-list">
+                <span class="feature-micro-tag"><i class="bi bi-arrow-left-right me-1"></i> Fluid Drag & Drop</span>
+                <span class="feature-micro-tag"><i class="bi bi-shield-check me-1"></i> Lost Reason Guard</span>
+                <span class="feature-micro-tag"><i class="bi bi-arrow-counterclockwise me-1"></i> AM Reopen Deal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 2: Apparel Category Revenue -->
+          <div class="col-lg-6 col-12">
+            <div class="feature-card">
+              <div class="feature-icon-box icon-box-emerald">
+                <i class="bi bi-pie-chart"></i>
+              </div>
+              <h3 class="feature-card-title">Apparel Category Revenue & Margin Intelligence</h3>
+              <p class="feature-card-desc">
+                Gain real-time financial visibility segmented by actual fashion categories: <strong>Hoodies, T-Shirts, Shirts, Jeans, Joggers, and Accessories</strong>. Understand which silhouettes drive closed revenue versus open pipeline forecasts.
+              </p>
+              <div class="feature-card-badge-list">
+                <span class="feature-micro-tag"><i class="bi bi-currency-rupee me-1"></i> Tabular INR Currency</span>
+                <span class="feature-micro-tag"><i class="bi bi-box-seam me-1"></i> Unit Volume Rollups</span>
+                <span class="feature-micro-tag"><i class="bi bi-bar-chart-line me-1"></i> Category Breakdown</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 3: Sales Rep Tracking & Role Matrix -->
+          <div class="col-lg-6 col-12">
+            <div class="feature-card">
+              <div class="feature-icon-box icon-box-purple">
+                <i class="bi bi-people"></i>
+              </div>
+              <h3 class="feature-card-title">Representative Tracking & Strict Role Visibility</h3>
+              <p class="feature-card-desc">
+                A single client-side security authority matrix: <strong>Sales Reps</strong> (Priya & Arjun) focus on their allotted deals and client priority queues; <strong>Account Managers</strong> (Meera) access global KPIs, deal reopen, and data export; while <strong>Customer Success</strong> (Kavya) operates in verified read-only mode.
+              </p>
+              <div class="feature-card-badge-list">
+                <span class="feature-micro-tag"><i class="bi bi-person-badge me-1"></i> Simulated Switcher</span>
+                <span class="feature-micro-tag"><i class="bi bi-lock me-1"></i> Granular Permissions</span>
+                <span class="feature-micro-tag"><i class="bi bi-trophy me-1"></i> Rep Win Rates</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 4: Follow-up Automation & Swatch Queue -->
+          <div class="col-lg-6 col-12">
+            <div class="feature-card">
+              <div class="feature-icon-box icon-box-amber">
+                <i class="bi bi-check2-square"></i>
+              </div>
+              <h3 class="feature-card-title">Follow-up Automation & Swatch Tracking</h3>
+              <p class="feature-card-desc">
+                Never lose a college fest or corporate merch deal to slow replies. Schedule and complete client check-ins with dedicated micro-tags for <strong>Calls, WhatsApp messages, swatch sample dispatches, and in-person showroom meetings</strong>, complete with WCAG-compliant explicit <strong>⚠️ Overdue</strong> alerts.
+              </p>
+              <div class="feature-card-badge-list">
+                <span class="feature-micro-tag"><i class="bi bi-whatsapp me-1 text-success"></i> WhatsApp Tracking</span>
+                <span class="feature-micro-tag"><i class="bi bi-box me-1 text-primary"></i> Sample Dispatches</span>
+                <span class="feature-micro-tag"><i class="bi bi-exclamation-triangle me-1 text-danger"></i> Overdue Flags</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 5. INTERACTIVE DROP VISIBILITY SHOWCASE                                  -->
+    <!-- ======================================================================= -->
+    <section class="section-padding showcase-section" id="pipeline">
+      <div class="container px-3 px-lg-4">
+        <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
+          <div>
+            <span class="section-tag">Interactive Preview</span>
+            <h2 class="section-title mb-1">Wholesale Drop & Order Visibility</h2>
+            <p class="section-desc mb-0">Browse real-world apparel deals filtered by production status and order volume.</p>
+          </div>
+          <!-- Filter Switcher -->
+          <div class="showcase-pill-nav" role="tablist">
+            <button type="button" class="showcase-pill-btn active" data-filter="all">All Drops (8)</button>
+            <button type="button" class="showcase-pill-btn" data-filter="hoodies">Hoodies</button>
+            <button type="button" class="showcase-pill-btn" data-filter="tees">T-Shirts</button>
+            <button type="button" class="showcase-pill-btn" data-filter="won">Won Only</button>
+          </div>
+        </div>
+
+        <!-- Deals Grid -->
+        <div class="row g-3" id="showcaseDealsGrid">
+          <!-- Deal Item 1 -->
+          <div class="col-lg-3 col-md-6 col-12 deal-showcase-item" data-category="hoodies" data-status="open">
+            <div class="order-drop-card h-100">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-primary-subtle text-primary border border-primary small">D-002 &bull; Negotiation</span>
+                <span class="badge bg-warning-subtle text-warning border border-warning small">Medium</span>
+              </div>
+              <h4 class="h6 fw-bold mb-1 text-dark">500 Fleece Hoodies Drop</h4>
+              <div class="text-secondary small mb-2"><i class="bi bi-buildings"></i> NexTech Systems</div>
+              <div class="small text-secondary mb-3">
+                <span class="fashion-tag">Hoodies</span>
+                <span class="fashion-tag">Winter 26</span>
+                <span class="fashion-tag tabular-nums">500 pcs</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-baseline pt-2 border-top">
+                <div class="h5 fw-bold text-success mb-0 tabular-nums">₹6,50,000</div>
+                <div class="micro-text text-secondary">Target: 10d</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deal Item 2 -->
+          <div class="col-lg-3 col-md-6 col-12 deal-showcase-item" data-category="tees" data-status="won">
+            <div class="order-drop-card h-100" style="border-left: 3px solid var(--sd-emerald);">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-success-subtle text-success border border-success small">D-001 &bull; Won</span>
+                <span class="badge bg-danger-subtle text-danger border border-danger small">High Priority</span>
+              </div>
+              <h4 class="h6 fw-bold mb-1 text-dark">Anime Capsule Drop</h4>
+              <div class="text-secondary small mb-2"><i class="bi bi-stars"></i> Otaku Merch Studio</div>
+              <div class="small text-secondary mb-3">
+                <span class="fashion-tag">T-shirts</span>
+                <span class="fashion-tag">Fall 26</span>
+                <span class="fashion-tag tabular-nums">1,000 pcs</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-baseline pt-2 border-top">
+                <div class="h5 fw-bold text-success mb-0 tabular-nums">₹8,40,000</div>
+                <div class="micro-text text-success fw-semibold"><i class="bi bi-check-circle"></i> Won Today</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deal Item 3 -->
+          <div class="col-lg-3 col-md-6 col-12 deal-showcase-item" data-category="tees" data-status="open">
+            <div class="order-drop-card h-100">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-info-subtle text-info border border-info small">D-003 &bull; Proposal</span>
+                <span class="badge bg-danger-subtle text-danger border border-danger small">High Priority</span>
+              </div>
+              <h4 class="h6 fw-bold mb-1 text-dark">Blitz College Fest Merch</h4>
+              <div class="text-secondary small mb-2"><i class="bi bi-mortarboard"></i> Blitz Youth Fest</div>
+              <div class="small text-secondary mb-3">
+                <span class="fashion-tag">T-shirts</span>
+                <span class="fashion-tag">College Fest</span>
+                <span class="fashion-tag tabular-nums">1,200 pcs</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-baseline pt-2 border-top">
+                <div class="h5 fw-bold text-success mb-0 tabular-nums">₹7,20,000</div>
+                <div class="micro-text text-secondary">Target: 20d</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Deal Item 4 -->
+          <div class="col-lg-3 col-md-6 col-12 deal-showcase-item" data-category="hoodies" data-status="won">
+            <div class="order-drop-card h-100" style="border-left: 3px solid var(--sd-emerald);">
+              <div class="d-flex justify-content-between align-items-start mb-2">
+                <span class="badge bg-success-subtle text-success border border-success small">D-005 &bull; Won</span>
+                <span class="badge bg-primary-subtle text-primary border border-primary small">Medium</span>
+              </div>
+              <h4 class="h6 fw-bold mb-1 text-dark">Heavyweight Streetwear Zip-Ups</h4>
+              <div class="text-secondary small mb-2"><i class="bi bi-shop"></i> UrbanThreads Retail</div>
+              <div class="small text-secondary mb-3">
+                <span class="fashion-tag">Hoodies</span>
+                <span class="fashion-tag">Winter 26</span>
+                <span class="fashion-tag tabular-nums">800 pcs</span>
+              </div>
+              <div class="d-flex justify-content-between align-items-baseline pt-2 border-top">
+                <div class="h5 fw-bold text-success mb-0 tabular-nums">₹6,50,000</div>
+                <div class="micro-text text-success fw-semibold"><i class="bi bi-check-circle"></i> Won This Month</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-4">
+          <a href="app.html#pipeline" class="btn btn-electric">
+            Open Full 5-Stage Board in App <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 6. TESTIMONIALS & INDUSTRY PROOF                                        -->
+    <!-- ======================================================================= -->
+    <section class="section-padding bg-white" id="testimonials">
+      <div class="container px-3 px-lg-4">
+        <div class="text-center max-w-700 mx-auto mb-5">
+          <span class="section-tag">Industry Feedback</span>
+          <h2 class="section-title">Trusted By B2B Merchandisers & Streetwear Labels</h2>
+          <p class="section-desc mx-auto">
+            See how fast-fashion teams coordinate seasonal capsules, bulk corporate apparel, and wholesale drops without messy spreadsheets.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Quote 1 -->
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="testimonial-card">
+              <i class="bi bi-quote quote-icon"></i>
+              <p class="testimonial-text">
+                "We do 4 major streetwear drops a year plus 20+ corporate batch orders. StyleDesk gives our sales reps instant clarity on sample dispatch deadlines and prevents deals from stalling."
+              </p>
+              <div class="d-flex align-items-center gap-3 pt-2 border-top">
+                <div class="testimonial-author-avatar">RD</div>
+                <div>
+                  <div class="fw-bold text-dark small">Rohan Deshmukh</div>
+                  <div class="text-secondary micro-text">Head of Wholesale, D2C Apparel</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quote 2 -->
+          <div class="col-lg-4 col-md-6 col-12">
+            <div class="testimonial-card">
+              <i class="bi bi-quote quote-icon"></i>
+              <p class="testimonial-text">
+                "The apparel category revenue breakdown is gold. We can immediately see whether our fleece hoodie margins or graphic tee volume are hitting our seasonal targets."
+              </p>
+              <div class="d-flex align-items-center gap-3 pt-2 border-top">
+                <div class="testimonial-author-avatar">SM</div>
+                <div>
+                  <div class="fw-bold text-dark small">Sneha Mukherjee</div>
+                  <div class="text-secondary micro-text">Merchandising Director</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quote 3 -->
+          <div class="col-lg-4 col-md-12 col-12">
+            <div class="testimonial-card">
+              <i class="bi bi-quote quote-icon"></i>
+              <p class="testimonial-text">
+                "Zero installation and zero backend headaches. It runs instantly in our browser, persists cleanly to local storage, and the role switcher makes permissions crystal clear."
+              </p>
+              <div class="d-flex align-items-center gap-3 pt-2 border-top">
+                <div class="testimonial-author-avatar">AK</div>
+                <div>
+                  <div class="fw-bold text-dark small">Aman Kapoor</div>
+                  <div class="text-secondary micro-text">Brand Partnerships Lead</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 7. PRIMARY CTA CALLOUT BANNER                                           -->
+    <!-- ======================================================================= -->
+    <section class="container px-3 px-lg-4 mb-5">
+      <div class="cta-banner text-center text-md-start">
+        <div class="row align-items-center">
+          <div class="col-lg-8 col-12 mb-4 mb-lg-0">
+            <span class="badge bg-primary-subtle text-primary border border-primary px-3 py-1 mb-3">
+              <i class="bi bi-lightning-charge-fill me-1"></i> Instant Browser Execution
+            </span>
+            <h2 class="cta-banner-heading">Ready to scale your next seasonal apparel drop?</h2>
+            <p class="cta-banner-desc">
+              Experience zero-build B2B wholesale management. Track leads, convert qualified opportunities, and accelerate drop delivery today.
+            </p>
+          </div>
+          <div class="col-lg-4 col-12 text-center text-lg-end">
+            <a href="app.html#dashboard" class="btn btn-electric btn-electric-lg w-100 w-sm-auto mb-2" id="bannerPrimaryCta">
+              Open StyleDesk Studio <i class="bi bi-arrow-right"></i>
+            </a>
+            <div class="text-secondary small mt-2">
+              <i class="bi bi-shield-check text-success me-1"></i> No signup required &bull; Sample seed loaded
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- 8. FOOTER                                                               -->
+  <!-- ======================================================================= -->
+  <footer class="landing-footer">
+    <div class="container px-3 px-lg-4">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="landing-logo-mark">SD</span>
+            <span class="landing-logo-title fs-5">StyleDesk</span>
+            <span class="landing-logo-pill">B2B Studio</span>
+          </div>
+          <p class="text-secondary small mb-3">
+            Fast-fashion wholesale apparel pipeline, seasonal production drop tracking, and B2B partnership CRM.
+          </p>
+          <div class="text-secondary small">
+            Designed for D2C apparel labels, creator capsules, and bulk merchandise networks.
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <div class="footer-heading">Platform</div>
+          <a href="app.html#dashboard" class="footer-link">Dashboard</a>
+          <a href="app.html#leads" class="footer-link">Leads & Inquiries</a>
+          <a href="app.html#pipeline" class="footer-link">Pipeline Board</a>
+          <a href="app.html#tasks" class="footer-link">Outreach Tasks</a>
+        </div>
+
+        <div class="col-lg-2 col-md-6 col-6">
+          <div class="footer-heading">Apparel Drops</div>
+          <a href="app.html#pipeline" class="footer-link">Hoodies & Fleece</a>
+          <a href="app.html#pipeline" class="footer-link">T-Shirts & Tanks</a>
+          <a href="app.html#pipeline" class="footer-link">Denim & Jeans</a>
+          <a href="app.html#pipeline" class="footer-link">Campus Merch</a>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="footer-heading">Developer & Quality</div>
+          <a href="tests.html" class="footer-link" target="_blank">
+            <i class="bi bi-shield-check text-success me-1"></i> Automated Test Suite (48 Unit Tests)
+          </a>
+          <a href="README.md" class="footer-link" target="_blank">
+            <i class="bi bi-file-earmark-text me-1"></i> Technical README & Architecture
+          </a>
+          <div class="p-2 border rounded-3 bg-light-subtle small mt-3">
+            <strong>Sample data notice:</strong> Runs 100% in your browser. Role checks are a demonstration only.
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-between align-items-center pt-3 border-top flex-wrap gap-2">
+        <div class="small text-secondary">
+          &copy; 2026 StyleDesk CRM &bull; Fast-Fashion B2B Studio &bull; All rights reserved.
+        </div>
+        <div class="d-flex gap-3 small">
+          <a href="app.html#dashboard" class="text-secondary text-decoration-none">Launch App</a>
+          <a href="tests.html" class="text-secondary text-decoration-none">Run Tests</a>
+          <a href="#features" class="text-secondary text-decoration-none">Back to top &uarr;</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5.3 JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Interactive Filter Script for Showcase -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const filterButtons = document.querySelectorAll('.showcase-pill-btn');
+      const dealItems = document.querySelectorAll('.deal-showcase-item');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          const filter = btn.getAttribute('data-filter');
+
+          dealItems.forEach(function (item) {
+            const cat = item.getAttribute('data-category');
+            const status = item.getAttribute('data-status');
+
+            if (filter === 'all') {
+              item.style.display = 'block';
+            } else if (filter === 'hoodies') {
+              item.style.display = (cat === 'hoodies') ? 'block' : 'none';
+            } else if (filter === 'tees') {
+              item.style.display = (cat === 'tees') ? 'block' : 'none';
+            } else if (filter === 'won') {
+              item.style.display = (status === 'won') ? 'block' : 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>
+
