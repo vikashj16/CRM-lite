@@ -14,38 +14,31 @@ window.CRM.app = window.CRM.app || {};
   const THEMES = {
     default: {
       bsTheme: 'light',
-      label: 'Studio White (Clean Minimalist)',
-      subtitle: 'B2B STUDIO'
+      label: 'Studio White (Clean Minimalist)'
     },
     slatedark: {
       bsTheme: 'dark',
-      label: 'Slate Dark (Deep Slate)',
-      subtitle: 'B2B STUDIO &bull; Slate Dark'
+      label: 'Slate Dark (Deep Slate)'
     },
     softivory: {
       bsTheme: 'light',
-      label: 'Soft Ivory (Warm Editorial)',
-      subtitle: 'B2B STUDIO &bull; Soft Ivory'
+      label: 'Soft Ivory (Warm Editorial)'
     },
     snitch: {
       bsTheme: 'dark',
-      label: 'Snitch-style (Black + Neon)',
-      subtitle: 'B2B STUDIO &bull; Snitch Edition'
+      label: 'Snitch-style (Black + Neon)'
     },
     bewakoof: {
       bsTheme: 'light',
-      label: 'Bewakoof-style (Yellow + Charcoal)',
-      subtitle: 'B2B STUDIO &bull; Bewakoof Edition'
+      label: 'Bewakoof-style (Yellow + Charcoal)'
     },
     souledstore: {
       bsTheme: 'light',
-      label: 'Souled Store-style (Red + White)',
-      subtitle: 'B2B STUDIO &bull; Souled Store Edition'
+      label: 'Souled Store-style (Red + White)'
     },
     hm: {
       bsTheme: 'light',
-      label: 'H&M-style (High-Street Red + White)',
-      subtitle: 'B2B STUDIO &bull; H&M Edition'
+      label: 'H&M-style (High-Street Red + White)'
     }
   };
 
@@ -53,11 +46,6 @@ window.CRM.app = window.CRM.app || {};
     const config = THEMES[themeKey] || THEMES.default;
     document.documentElement.setAttribute('data-bs-theme', config.bsTheme);
     document.documentElement.setAttribute('data-crm-theme', themeKey);
-
-    const subtitleEl = document.getElementById('navbarBrandSubtitle');
-    if (subtitleEl) {
-      subtitleEl.innerHTML = config.subtitle;
-    }
 
     const currentThemeLabel = document.getElementById('currentThemeLabel');
     if (currentThemeLabel) {

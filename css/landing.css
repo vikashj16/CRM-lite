@@ -269,6 +269,7 @@ h1, h2, h3, h4, h5, h6 {
 .hero-gradient-text {
   background: linear-gradient(135deg, #18181b 20%, var(--sd-blue-electric) 70%, var(--sd-emerald) 100%);
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -568,6 +569,49 @@ h1, h2, h3, h4, h5, h6 {
 .status-emerald { background-color: var(--sd-emerald); box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2); }
 .status-blue { background-color: var(--sd-blue-electric); box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2); }
 .status-amber { background-color: #f59e0b; box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2); }
+
+.max-w-700 {
+  max-width: 700px;
+}
+
+.shadow-xs {
+  box-shadow: var(--sd-shadow-sm);
+}
+
+.micro-text {
+  font-size: 0.775rem;
+  color: var(--sd-ink-muted);
+}
+
+.btn-subtle-success {
+  background-color: var(--sd-emerald-light);
+  border: 1px solid var(--sd-emerald-border);
+  color: var(--sd-emerald-hover);
+  border-radius: 6px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.825rem;
+  font-weight: 600;
+  transition: all 0.12s ease;
+}
+
+.btn-subtle-success:hover {
+  background-color: var(--sd-emerald-hover);
+  color: #ffffff;
+  border-color: var(--sd-emerald-hover);
+}
+
+.fashion-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  border-radius: 6px;
+  background-color: var(--sd-bg-subtle);
+  border: 1px solid var(--sd-border);
+  color: var(--sd-ink-secondary);
+}
 
 /* ========================================================================= */
 /* TESTIMONIALS / BRAND STRIP                                                */

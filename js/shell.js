@@ -98,7 +98,6 @@ window.CRM = window.CRM || {};
           <a class="navbar-brand d-flex align-items-center gap-2" href="#dashboard" data-route="dashboard">
             <span class="brand-logo-mark">SD</span>
             <span class="brand-title">StyleDesk</span>
-            <span class="navbar-brand-badge" id="navbarBrandSubtitle">B2B STUDIO</span>
           </a>
 
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
